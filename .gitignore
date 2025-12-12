@@ -1,6 +1,15 @@
+# datasets
 img/
+*.jpg
+*.png
+
+# virtual environment
 venv/
+
+# catboost
+catboost_info/
+tmp/
+
+# python
 __pycache__/
 *.pyc
-.DS_Store
-
