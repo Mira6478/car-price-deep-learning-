@@ -1,9 +1,6 @@
+img/
 venv/
 __pycache__/
-.ipynb_checkpoints/
-catboost_info/
-tmp/
-learn/
-test/
 *.pyc
 .DS_Store
+
